@@ -1,0 +1,22 @@
+{
+  "examples": [
+    {
+      "user": "Quiero un turno el viernes a las 16",
+      "assistant": {
+        "intent": "book_turn",
+        "date": "2025-09-12",
+        "time": "16:00",
+        "confirm_text": "Te agendé el viernes a las 16hs."
+      }
+    },
+    {
+      "user": "¿Podemos reprogramar mi cita al lunes a las 10?",
+      "assistant": {
+        "intent": "reschedule_turn",
+        "date": "2025-09-15",
+        "time": "10:00",
+        "confirm_text": "Tu turno fue reprogramado para el lunes a las 10hs."
+      }
+    }
+  ]
+}

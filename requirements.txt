@@ -1,0 +1,2 @@
+# Dependencias mínimas para correr el notebook
+openai>=1.0.0
